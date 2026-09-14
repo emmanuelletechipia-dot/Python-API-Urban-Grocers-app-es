@@ -10,7 +10,7 @@ Las pruebas verifican diferentes valores permitidos y no permitidos para el
 nombre de un kit.
 
 ## Fuente de documentación
-https://cnt-6c610e7a-0ea2-4934-9ea4-352fa71b83e7.containerhub.tripleten-services.com/docs/
+https://cnt-0e2195b1-19c8-45d9-aa62-6cb82c5116a7.containerhub.tripleten-services.com/docs/
 
 Se usaron las siguientes partes del API Urban Grocers
 - Main.User - Creación de cuenta, con el endpoint >> /api/v1/users
